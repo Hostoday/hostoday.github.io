@@ -1,20 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Curriculum vitae of Hojun Jeong, M.S. researcher at Gachon University working on knowledge editing, forgetting, and representation dynamics." />
-  <meta name="author" content="Hojun Jeong" />
-  <meta property="og:title" content="CV · Hojun Jeong" />
-  <meta property="og:description" content="Education, publications, research experience, awards, and technical skills of Hojun Jeong." />
-  <meta property="og:type" content="website" />
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="Curriculum vitae of Hojun Jeong, M.S. researcher at Gachon University working on knowledge editing, forgetting, and representation dynamics."/>
+  <meta name="author" content="Hojun Jeong"/>
+  <meta property="og:title" content="CV · Hojun Jeong"/>
+  <meta property="og:description" content="Education, publications, research experience, awards, and technical skills of Hojun Jeong."/>
+  <meta property="og:type" content="website"/>
   <title>CV · Hojun Jeong</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-  <link rel="stylesheet" href="assets/styles.css?v=20260719-4" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="assets/styles.css?v=20260719-4"/>
   <script>
     try {
-      document.documentElement.dataset.theme = localStorage.getItem('theme') ||
-        (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.dataset.theme =
+        localStorage.getItem('theme') ||
+        (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light');
     } catch (e) {}
   </script>
   <style>
@@ -36,7 +37,7 @@
   <a class="skip-link" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="nav-wrap">
-      <a class="site-name" href="index.html">Hojun Jeong <span>정호준</span></a>
+      <a class="site-name" href="index.html">Hojun Jeong <span lang="ko">정호준</span></a>
       <div class="nav-actions">
         <nav class="site-nav" aria-label="Primary navigation">
           <a href="index.html">About</a>
@@ -44,10 +45,10 @@
           <a href="research.html">Research</a>
           <a href="cv.html" aria-current="page">CV</a>
         </nav>
-        <button class="icon-button" type="button" data-theme-toggle aria-label="Use dark theme"></button>
-        <button class="icon-button menu-button" type="button" data-menu-toggle aria-label="Open navigation" aria-expanded="false">
-          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" />
+        <button class="icon-button" data-theme-toggle type="button" aria-label="Use dark theme"></button>
+        <button class="icon-button menu-button" data-menu-toggle type="button" aria-expanded="false" aria-label="Open navigation">
+          <svg aria-hidden="true" height="18" viewBox="0 0 24 24" width="18">
+            <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
           </svg>
         </button>
       </div>
@@ -58,7 +59,7 @@
     <header class="page-header">
       <p class="kicker">Curriculum vitae</p>
       <h1>CV</h1>
-      <p>Research interests, education, publications, research experience, awards, presentations, and technical skills. The complete PDF is available below.</p>
+      <p>Research interests, education, publications, research experience, awards, competition results, presentations, and technical skills. The downloadable CV is available below.</p>
     </header>
 
     <div class="cv-toolbar">
@@ -75,7 +76,7 @@
       <h2 id="education-heading">Education</h2>
       <div class="timeline-list">
         <article class="timeline-item">
-          <p class="timeline-date">Mar 2025–Present</p>
+          <p class="timeline-date">Mar 2025–Feb 2027 (Expected)</p>
           <div>
             <h3>M.S. in AI Software (Artificial Intelligence)</h3>
             <p class="timeline-place">Gachon University · Advisor: Prof. Sangwoo Kang · GPA: 4.3 / 4.5</p>
@@ -105,41 +106,52 @@
           <span class="pub-venue">Peer-reviewed international conference · EMNLP 2026 Findings</span>
           <h3 class="pub-title">KLOD: Locality-Preserving Knowledge Editing via Non-Target Distribution Preservation</h3>
           <p class="pub-authors"><span class="me">Hojun Jeong*</span>, Gyunyeop Kim*, and Sangwoo Kang</p>
-          <p class="pub-meta">Findings of the Association for Computational Linguistics: EMNLP 2026 · Accepted / to appear</p>
+          <p class="pub-meta">Findings of the Association for Computational Linguistics: EMNLP 2026, pp. 26264–26286, October 2026 · *Equal contribution</p>
           <div class="pub-links">
-            <a href="assets/pdf/KLOD_EMNLP_2026.pdf" target="_blank" rel="noopener">Paper ↗</a>
-            <a href="https://github.com/Hostoday/KLOD" target="_blank" rel="noopener">Code ↗</a>
+            <a href="https://aclanthology.org/2026.findings-emnlp.1241/" target="_blank" rel="noopener noreferrer">Paper ↗</a>
+            <a href="https://github.com/Hostoday/KLOD" target="_blank" rel="noopener noreferrer">Code ↗</a>
             <a href="publications.html#klod-publication">Publication details →</a>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="pub-venue">Peer-reviewed international journal · Mathematics 2026</span>
+          <h3 class="pub-title">Target Realization and Base-Relative Drift in Sequential Knowledge Editing: An Empirical Diagnostic Study</h3>
+          <p class="pub-authors"><span class="me">Hojun Jeong</span> and Sangwoo Kang</p>
+          <p class="pub-meta">Mathematics, 2026, 14(24), Article 4634 · December 2026</p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.3390/math14244634" target="_blank" rel="noopener noreferrer">Paper ↗</a>
+            <a href="publications.html#beyond-norm-publication">Publication details →</a>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="pub-venue">Domestic conference · HCLT 2025</span>
+          <h3 class="pub-title">A Verify-Refine Hybrid for Dialogue Summarization with Topic Segmentation and Keypoint Coverage</h3>
+          <p class="pub-authors"><span class="me">Hojun Jeong</span> and Sangwoo Kang</p>
+          <p class="pub-meta">37th Annual Conference on Human and Language Technology, pp. 359–364, October 2025 · In Korean</p>
+          <p class="pub-award">Outstanding Presentation Paper Award · HCLT 2025</p>
+          <div class="pub-links">
+            <a href="https://koreascience.kr/article/CFKO202533743214929.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+            <a href="publications.html#hclt-publication">Publication details →</a>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="pub-venue">Domestic conference · KCC 2025</span>
+          <h3 class="pub-title">Structured Zero-Shot Prompts through Rule-Based Intent Analysis for Dialogue Summarization</h3>
+          <p class="pub-authors"><span class="me">Hojun Jeong</span> and Sangwoo Kang</p>
+          <p class="pub-meta">Korea Computer Congress, pp. 548–550, July 2025 · In Korean</p>
+          <div class="pub-links">
+            <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318242" target="_blank" rel="noopener noreferrer">Paper ↗</a>
+            <a href="publications.html#kcc-publication">Publication details →</a>
           </div>
         </article>
         <article class="publication">
           <span class="pub-venue">Manuscript under review · Expert Systems with Applications</span>
           <h3 class="pub-title">Probability-Lift Fine-Tuning for Knowledge Editing: Target-Token Prior as a Signal of Update Demand</h3>
           <p class="pub-authors"><span class="me">Hojun Jeong*</span>, Gyunyeop Kim*, and Sangwoo Kang</p>
-          <p class="pub-meta">Under review at Expert Systems with Applications</p>
-          <div class="pub-links"><a href="publications.html#plft-publication">Manuscript details →</a></div>
-        </article>
-        <article class="publication">
-          <span class="pub-venue">Manuscript under review · MDPI journal</span>
-          <h3 class="pub-title">Beyond Norm Growth: A Geometric Decomposition of Hidden-State Drift in Sequential Knowledge Editing</h3>
-          <p class="pub-authors"><span class="me">Hojun Jeong</span> and Sangwoo Kang</p>
-          <p class="pub-meta">Under review at an MDPI journal</p>
-          <div class="pub-links"><a href="publications.html#beyond-norm-publication">Manuscript details →</a></div>
-        </article>
-        <article class="publication">
-          <span class="pub-venue">Domestic conference · HCLT 2025</span>
-          <h3 class="pub-title">A Verify-Refine Hybrid for Dialogue Summarization with Topic Segmentation and Keypoint Coverage</h3>
-          <p class="pub-authors"><span class="me">Hojun Jeong</span> and Sangwoo Kang</p>
-          <p class="pub-meta">HCLT 2025, pp. 359–364, October 2025 · In Korean</p>
-          <p class="pub-award">Outstanding Presentation Paper Award · HCLT 2025</p>
-          <div class="pub-links"><a href="publications.html">Publication details →</a></div>
-        </article>
-        <article class="publication">
-          <span class="pub-venue">Domestic conference · KCC 2025</span>
-          <h3 class="pub-title">Structured Zero-Shot Prompts through Rule-Based Intent Analysis for Dialogue Summarization</h3>
-          <p class="pub-authors"><span class="me">Hojun Jeong</span> and Sangwoo Kang</p>
-          <p class="pub-meta">Korea Computer Congress (KCC 2025), July 2025 · In Korean</p>
-          <div class="pub-links"><a href="publications.html">Publication details →</a></div>
+          <p class="pub-meta">Under review at <em>Expert Systems with Applications</em> · *Equal contribution</p>
+          <div class="pub-links">
+            <a href="publications.html#plft-publication">Manuscript details →</a>
+          </div>
         </article>
       </div>
       <p class="pub-meta">* Equal contribution.</p>
@@ -153,7 +165,6 @@
           <div>
             <h3>Graduate Research Student</h3>
             <p class="timeline-place">ISNLP Lab, Gachon University · Advisor: Prof. Sangwoo Kang</p>
-
             <div class="cv-project">
               <h4>KLOD — Locality-Preserving Sequential Knowledge Editing</h4>
               <p class="pub-meta">EMNLP 2026 Findings</p>
@@ -165,22 +176,22 @@
             </div>
 
             <div class="cv-project">
+              <h4>Target Realization and Base-Relative Drift — Diagnostic Study of Sequential Editing</h4>
+              <p class="pub-meta">Mathematics (2026)</p>
+              <ul class="compact-list">
+                <li>Analyzed target realization residuals and base-relative representation geometry across 40 sequential editing trajectories spanning two models, two datasets, two editors, and five editing conditions.</li>
+                <li>Investigated parallel and orthogonal displacement components and their relationships with behavioral preservation.</li>
+                <li>Found that angle to Base improved current-locality prediction under the primary evaluation specification, while identifying limitations of component-specific causal attribution.</li>
+              </ul>
+            </div>
+
+            <div class="cv-project">
               <h4>PLFT-KE — Target-Prior-Aware Fine-Tuning for Knowledge Editing</h4>
               <p class="pub-meta">Under review</p>
               <ul class="compact-list">
                 <li>Studied forgetting using controlled synthetic biographies with 50K pre-training and 50K fine-tuning individuals; found target-token prior more informative than general output-token confidence in this setting.</li>
                 <li>Developed a two-stage probability-lift initialization: optimize a latent shift with the model frozen, convert it into a rank-1 weight update, then consolidate using standard fine-tuning.</li>
                 <li>On LLaMA-3.2-3B / CounterFact, improved FT-M score from 58.43 to 72.41 and specificity from 33.55 to 59.40; observed weaker and heterogeneous gains in long sequential editing.</li>
-              </ul>
-            </div>
-
-            <div class="cv-project">
-              <h4>Beyond Norm Growth — Geometric Analysis of Hidden-State Drift</h4>
-              <p class="pub-meta">Under review</p>
-              <ul class="compact-list">
-                <li>Decomposed base-relative hidden-state displacement into parallel and orthogonal components to distinguish representation drift from scalar norm growth.</li>
-                <li>Observed an approximately 98.7–99.3% checkpoint-median orthogonal displacement-energy share at the measured boundary; tested orthogonal interventions against same-final-norm parallel controls.</li>
-                <li>Across 34 eligible endpoint states, 25% orthogonal reduction yielded mean changes of +0.729 percentage points in locality and +0.333 percentage points in teacher-forced efficacy, with heterogeneous effects.</li>
               </ul>
             </div>
 
@@ -196,8 +207,8 @@
         <article class="timeline-item">
           <p class="timeline-date">Sep 2023–Feb 2025</p>
           <div>
-            <h3>Research Assistant</h3>
-            <p class="timeline-place">NLP / AI Lab, Gachon University · Advisor: Prof. Sangwoo Kang</p>
+            <h3>Undergraduate Research Assistant</h3>
+            <p class="timeline-place">ISNLP Lab, Gachon University · Advisor: Prof. Sangwoo Kang</p>
             <ul class="compact-list">
               <li>Developed fine-tuning, prompting, and evaluation pipelines for dialogue summarization and knowledge editing; contributed to Korean conference publications.</li>
             </ul>
@@ -213,7 +224,50 @@
           <p class="timeline-date">Oct 2025</p>
           <div>
             <h3>Outstanding Presentation Paper Award</h3>
-            <p class="timeline-place">HCLT 2025 · For “A Verify-Refine Hybrid for Dialogue Summarization with Topic Segmentation and Keypoint Coverage”</p>
+            <p class="timeline-place">HCLT 2025</p>
+            <p>For “A Verify-Refine Hybrid for Dialogue Summarization with Topic Segmentation and Keypoint Coverage.”</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <p class="timeline-date">Oct 2024</p>
+          <div>
+            <h3>Gold Prize (Director’s Award)</h3>
+            <p class="timeline-place">National Institute of Korean Language (NIKL)</p>
+            <p>2024 Korean Language Proficiency Evaluation Competition for AI</p>
+            <a class="text-link" href="https://www.gachon.ac.kr/aisw/10207/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYWlzdyUyRjE2NDglMkYxMDU1MzIlMkZhcnRjbFZpZXcuZG8lM0Y%3D" target="_blank" rel="noopener noreferrer">Award announcement ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cv-section" id="competitions" aria-labelledby="competitions-heading">
+      <h2 id="competitions-heading">Competition results</h2>
+      <div class="timeline-list">
+        <article class="timeline-item">
+          <p class="timeline-date">Aug 2024</p>
+          <div>
+            <h3>Dialogue Context Inference (Track A)</h3>
+            <p class="timeline-place">National Institute of Korean Language · GCU_ISNLP_A</p>
+            <p><strong>1st out of 62 teams</strong> on the competition leaderboard.</p>
+            <a class="text-link" href="https://kli.korean.go.kr/taskOrdtm/taskLeaderBoard.do?clCd=END_TASK&amp;subMenuId=sub04&amp;taskOrdtmId=144" target="_blank" rel="noopener noreferrer">Official leaderboard ↗</a>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <p class="timeline-date">Aug 2024</p>
+          <div>
+            <h3>Everyday Dialogue Summarization (Track A)</h3>
+            <p class="timeline-place">National Institute of Korean Language · GCU_ISNLP_B</p>
+            <p><strong>3rd out of 48 teams</strong> on the competition leaderboard.</p>
+            <a class="text-link" href="https://kli.korean.go.kr/taskOrdtm/taskLeaderBoard.do?clCd=END_TASK&amp;subMenuId=sub04&amp;taskOrdtmId=146" target="_blank" rel="noopener noreferrer">Official leaderboard ↗</a>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <p class="timeline-date">Oct 2023</p>
+          <div>
+            <h3>Story Completion</h3>
+            <p class="timeline-place">National Institute of Korean Language · <span lang="ko">국내산 자연어</span></p>
+            <p><strong>5th out of 40 teams</strong> on the competition leaderboard.</p>
+            <a class="text-link" href="https://kli.korean.go.kr/taskOrdtm/taskLeaderBoard.do?clCd=END_TASK&amp;subMenuId=sub04&amp;taskOrdtmId=102" target="_blank" rel="noopener noreferrer">Official leaderboard ↗</a>
           </div>
         </article>
       </div>
@@ -222,6 +276,13 @@
     <section class="cv-section" id="presentations" aria-labelledby="presentations-heading">
       <h2 id="presentations-heading">Presentations</h2>
       <div class="timeline-list">
+        <article class="timeline-item">
+          <p class="timeline-date">Oct 2026</p>
+          <div>
+            <h3>KLOD: Locality-Preserving Knowledge Editing via Non-Target Distribution Preservation</h3>
+            <p class="timeline-place">Poster presentation · EMNLP 2026 · Budapest, Hungary</p>
+          </div>
+        </article>
         <article class="timeline-item">
           <p class="timeline-date">Oct 2025</p>
           <div>
@@ -265,7 +326,7 @@
   <footer class="site-footer">
     <div class="footer-wrap">
       <span>© 2026 Hojun Jeong</span>
-      <span>Last updated October 2026</span>
+      <span>Last updated December 2026</span>
     </div>
   </footer>
   <script src="assets/script.js"></script>

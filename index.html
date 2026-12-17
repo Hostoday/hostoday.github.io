@@ -25,7 +25,7 @@
   <a class="skip-link" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="nav-wrap">
-      <a class="site-name" href="index.html">Hojun Jeong <span>정호준</span></a>
+      <a class="site-name" href="index.html">Hojun Jeong <span lang="ko">정호준</span></a>
       <div class="nav-actions">
         <nav class="site-nav" aria-label="Primary navigation">
           <a href="index.html" aria-current="page">About</a>
@@ -33,8 +33,8 @@
           <a href="research.html">Research</a>
           <a href="cv.html">CV</a>
         </nav>
-        <button class="icon-button" data-theme-toggle="" type="button" aria-label="Use dark theme"></button>
-        <button class="icon-button menu-button" data-menu-toggle="" type="button" aria-expanded="false" aria-label="Open navigation">
+        <button class="icon-button" data-theme-toggle type="button" aria-label="Use dark theme"></button>
+        <button class="icon-button menu-button" data-menu-toggle type="button" aria-expanded="false" aria-label="Open navigation">
           <svg aria-hidden="true" height="18" viewBox="0 0 24 24" width="18">
             <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
           </svg>
@@ -51,14 +51,15 @@
           <h1 id="home-heading">Hojun Jeong</h1>
           <p class="hero-role">M.S. Student in Artificial Intelligence at Gachon University</p>
           <div class="hero-copy">
-            <p>I am a graduate researcher in the <strong>ISNLP Lab</strong> at Gachon University, advised by Prof. Sangwoo Kang.</p>
-            <p>My research focuses on how factual knowledge is updated, retained, and forgotten in large language models. I am interested in knowledge editing, sequential model updates, representation dynamics, and mechanistic interpretability.</p>
-            <p>My current projects investigate locality-preserving knowledge editing (<strong>KLOD</strong>), target-prior-aware fine-tuning (<strong>PLFT-KE</strong>), and the geometry of hidden-state drift (<strong>Beyond Norm Growth</strong>). I also study early-stage forgetting and layer-wise transformations during fine-tuning. Earlier, I worked on dialogue summarization.</p>
+            <p>I am a graduate researcher in the <strong>ISNLP Lab</strong> at Gachon University, advised by Prof. Sangwoo Kang. I expect to graduate in February 2027.</p>
+            <p>My research focuses on knowledge editing, knowledge retention and forgetting, sequential model updates, representation dynamics, and mechanistic interpretability in large language models.</p>
+            <p>My research has been published in <strong>Findings of EMNLP 2026</strong> and <strong>Mathematics</strong>. I am particularly interested in understanding how model updates affect factual knowledge and behavioral preservation.</p>
           </div>
           <div class="link-row">
             <a href="mailto:wjdghwns12@gachon.ac.kr">Email</a>
             <a href="https://github.com/Hostoday" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://www.linkedin.com/in/hojun-jeong-korean/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://aclanthology.org/people/hojun-jeong/" target="_blank" rel="noopener noreferrer">ACL Anthology</a>
             <a href="assets/pdf/Hojun_Jeong_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
           </div>
         </div>
@@ -96,21 +97,54 @@
         <article class="overview-item">
           <p class="overview-index">03</p>
           <div>
-            <h3>Beyond Norm Growth · Hidden-state drift</h3>
-            <p>This work decomposes base-relative hidden-state displacement into parallel and orthogonal components to distinguish representation drift from scalar norm growth. Related ongoing research examines early-stage forgetting and layer-wise transformations. <a href="research.html#beyond-norm-growth">Project details →</a></p>
+            <h3>Target Realization and Base-Relative Drift</h3>
+            <p>This study examines the relationship between intended editing targets, realized hidden states, and behavioral preservation during sequential knowledge editing. Published in Mathematics (2026). <a href="research.html#beyond-norm-growth">Project details →</a></p>
           </div>
         </article>
       </div>
     </section>
 
     <section class="section" aria-labelledby="news-heading">
-      <div class="section-head"><h2 id="news-heading">Research news</h2></div>
+      <div class="section-head">
+        <h2 id="news-heading">Research news</h2>
+      </div>
       <div class="news-list">
-        <div class="news-item"><time class="news-date" datetime="2026-10">Oct 2026</time><p class="news-text">Research portfolio updated to include two manuscripts under review: PLFT-KE at <em>Expert Systems with Applications</em> and Beyond Norm Growth at an MDPI journal.</p></div>
-        <div class="news-item"><time class="news-date" datetime="2026-08">Aug 2026</time><p class="news-text">“KLOD: Locality-Preserving Knowledge Editing via Non-Target Distribution Preservation” was accepted to Findings of EMNLP 2026.</p></div>
-        <div class="news-item"><time class="news-date" datetime="2025-10">Oct 2025</time><p class="news-text">Received the Outstanding Presentation Paper Award at HCLT 2025 for “A Verify-Refine Hybrid for Dialogue Summarization with Topic Segmentation and Keypoint Coverage.”</p></div>
-        <div class="news-item"><time class="news-date" datetime="2025-07">Jul 2025</time><p class="news-text">Presented “Structured Zero-Shot Prompts through Rule-Based Intent Analysis for Dialogue Summarization” as a poster at KCC 2025.</p></div>
-        <div class="news-item"><time class="news-date" datetime="2025-03">Mar 2025</time><p class="news-text">Started the M.S. program in Artificial Intelligence at Gachon University.</p></div>
+        <div class="news-item">
+          <time class="news-date" datetime="2026-12">Dec 2026</time>
+          <p class="news-text">Our paper on target realization and base-relative drift in sequential knowledge editing was published in <a href="https://www.mdpi.com/2227-7390/14/24/4634" target="_blank" rel="noopener noreferrer">Mathematics</a>.</p>
+        </div>
+        <div class="news-item">
+          <time class="news-date" datetime="2026-10">Oct 2026</time>
+          <p class="news-text">KLOD was published in <a href="https://aclanthology.org/2026.findings-emnlp.1241/" target="_blank" rel="noopener noreferrer">Findings of EMNLP 2026</a> and presented as a poster in Budapest, Hungary.</p>
+        </div>
+        <div class="news-item">
+          <time class="news-date" datetime="2026-08">Aug 2026</time>
+          <p class="news-text">“KLOD: Locality-Preserving Knowledge Editing via Non-Target Distribution Preservation” was accepted to Findings of EMNLP 2026.</p>
+        </div>
+        <div class="news-item">
+          <time class="news-date" datetime="2025-10">Oct 2025</time>
+          <p class="news-text">Received the Outstanding Presentation Paper Award at HCLT 2025 for “A Verify-Refine Hybrid for Dialogue Summarization with Topic Segmentation and Keypoint Coverage.”</p>
+        </div>
+        <div class="news-item">
+          <time class="news-date" datetime="2025-07">Jul 2025</time>
+          <p class="news-text">Presented “Structured Zero-Shot Prompts through Rule-Based Intent Analysis for Dialogue Summarization” as a poster at KCC 2025.</p>
+        </div>
+        <div class="news-item">
+          <time class="news-date" datetime="2025-03">Mar 2025</time>
+          <p class="news-text">Started the M.S. program in Artificial Intelligence at Gachon University.</p>
+        </div>
+        <div class="news-item">
+          <time class="news-date" datetime="2024-10">Oct 2024</time>
+          <p class="news-text">Received the <a href="https://www.gachon.ac.kr/aisw/10207/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYWlzdyUyRjE2NDglMkYxMDU1MzIlMkZhcnRjbFZpZXcuZG8lM0Y%3D" target="_blank" rel="noopener noreferrer">Gold Prize (Director’s Award)</a> from the National Institute of Korean Language as a team member.</p>
+        </div>
+        <div class="news-item">
+          <time class="news-date" datetime="2024-08">Aug 2024</time>
+          <p class="news-text">Ranked 1st of 62 teams in dialogue context inference (GCU_ISNLP_A) and 3rd of 48 teams in everyday dialogue summarization (GCU_ISNLP_B) on the NIKL competition leaderboards.</p>
+        </div>
+        <div class="news-item">
+          <time class="news-date" datetime="2023-10">Oct 2023</time>
+          <p class="news-text">Ranked 5th of 40 teams in the NIKL Story Completion leaderboard as a member of <span lang="ko">국내산 자연어</span>.</p>
+        </div>
       </div>
     </section>
 
@@ -120,117 +154,162 @@
         <a href="publications.html">View all →</a>
       </div>
       <div class="publication-list">
-      <article class="publication" id="klod-publication">
-              <div>
-                <span class="pub-venue">EMNLP · Findings 2026</span>
-                <h3 class="pub-title">KLOD: Locality-Preserving Knowledge Editing via Non-Target Distribution Preservation</h3>
-                <p class="pub-authors"><span class="me">Hojun Jeong*</span>, Gyunyeop Kim*, and Sangwoo Kang</p>
-                <p class="pub-meta">Findings of the Association for Computational Linguistics: EMNLP 2026 · Accepted / To appear · *Equal contribution</p>
-                <div class="pub-links">
-                  <button aria-expanded="false" data-label="Summary" data-toggle-target="summary-klod" type="button">Summary</button>
-                  <button aria-expanded="false" data-label="BibTeX" data-toggle-target="bib-klod" type="button">BibTeX</button>
-                  <a href="assets/pdf/KLOD_EMNLP_2026.pdf" rel="noopener" target="_blank">PDF</a>
-                  <a href="https://github.com/Hostoday/KLOD" rel="noopener" target="_blank">Code</a>
-                </div>
-                <div class="pub-details" id="summary-klod">
-                  <p>Proposes a bounded target logit-odds objective and distribution-preserving KL constraints to mitigate locality degradation in sequential knowledge editing while maintaining high reliability. On LLaMA-3-8B-Instruct / CounterFact, locality improves from 1.87 to 44.75 with 99.70 reliability; experiments include sequences of up to 150,000 edits.</p>
-                </div>
-                <div class="pub-details" id="bib-klod">
-                  <pre id="bibtext-klod">@inproceedings{jeong2026klod,
-        title = {KLOD: Locality-Preserving Knowledge Editing via Non-Target Distribution Preservation},
-        author = {Jeong, Hojun and Kim, Gyunyeop and Kang, Sangwoo},
-        booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2026},
-        note = {Accepted, to appear},
-        year = {2026}
-      }</pre>
-                  <button class="button" data-copy-target="bibtext-klod" type="button">Copy BibTeX</button>
-                  <span class="copy-status" aria-live="polite"></span>
-                </div>
-              </div>
-            </article>
+        <article class="publication" id="klod-publication">
+          <div>
+            <span class="pub-venue">EMNLP · Findings 2026</span>
+            <h3 class="pub-title">KLOD: Locality-Preserving Knowledge Editing via Non-Target Distribution Preservation</h3>
+            <p class="pub-authors"><span class="me">Hojun Jeong*</span>, Gyunyeop Kim*, and Sangwoo Kang</p>
+            <p class="pub-meta">Findings of the Association for Computational Linguistics: EMNLP 2026, pp. 26264–26286, October 2026 · *Equal contribution</p>
+            <div class="pub-links">
+              <button aria-expanded="false" data-label="Summary" data-toggle-target="summary-klod" type="button">Summary</button>
+              <button aria-expanded="false" data-label="BibTeX" data-toggle-target="bib-klod" type="button">BibTeX</button>
+              <a href="https://aclanthology.org/2026.findings-emnlp.1241/" target="_blank" rel="noopener noreferrer">Paper</a>
+              <a href="https://aclanthology.org/2026.findings-emnlp.1241.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a href="https://arxiv.org/abs/2608.27839" target="_blank" rel="noopener noreferrer">arXiv</a>
+              <a href="https://github.com/Hostoday/KLOD" target="_blank" rel="noopener noreferrer">Code</a>
+            </div>
+            <div class="pub-details" id="summary-klod">
+              <p>Proposes a bounded target logit-odds objective and distribution-preserving KL constraints to mitigate locality degradation in sequential knowledge editing while maintaining high reliability. On LLaMA-3-8B-Instruct / CounterFact, locality improves from 1.87 to 44.75 with 99.70 reliability; experiments include sequences of up to 150,000 edits.</p>
+            </div>
+            <div class="pub-details" id="bib-klod">
+              <pre id="bibtext-klod">@inproceedings{jeong-etal-2026-klod,
+          title = {{KLOD}: Locality-Preserving Knowledge Editing via Non-Target Distribution Preservation},
+          author = {Jeong, Hojun and Kim, Gyunyeop and Kang, Sangwoo},
+          editor = {Lee, Hung-Yi and Dev, Sunipa and Li, Jessy and Elliott, Desmond},
+          booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2026},
+          month = oct,
+          year = {2026},
+          address = {Budapest, Hungary},
+          publisher = {Association for Computational Linguistics},
+          url = {https://aclanthology.org/2026.findings-emnlp.1241/},
+          doi = {10.18653/2026.findings-emnlp.1241},
+          pages = {26264--26286},
+          isbn = {979-8-89176-462-0}
+        }</pre>
+              <button class="button" data-copy-target="bibtext-klod" type="button">Copy BibTeX</button>
+              <span class="copy-status" aria-live="polite"></span>
+            </div>
+          </div>
+        </article>
 
-      <article class="publication" id="plft-publication">
-              <div>
-                <!-- Keep the old anchor working until other pages are updated. -->
-                <span id="prior-publication" aria-hidden="true"></span>
-                <span class="pub-venue">ESWA · Under review</span>
-                <h3 class="pub-title">Probability-Lift Fine-Tuning for Knowledge Editing: Target-Token Prior as a Signal of Update Demand</h3>
-                <p class="pub-authors"><span class="me">Hojun Jeong*</span>, Gyunyeop Kim*, and Sangwoo Kang</p>
-                <p class="pub-meta">Under review at <em>Expert Systems with Applications</em> · *Equal contribution</p>
-                <div class="pub-links">
-                  <button aria-expanded="false" data-label="Summary" data-toggle-target="summary-plft" type="button">Summary</button>
-                  <button aria-expanded="false" data-label="BibTeX" data-toggle-target="bib-plft" type="button">BibTeX</button>
-                </div>
-                <div class="pub-details" id="summary-plft">
-                  <p>Studies target-token prior probability as a signal of update demand and proposes a two-stage probability-lift initialization before fine-tuning. On LLaMA-3.2-3B / CounterFact, the FT-M score improves from 58.43 to 72.41 and specificity from 33.55 to 59.40. Improvements under long sequential editing are weaker and heterogeneous.</p>
-                </div>
-                <div class="pub-details" id="bib-plft">
-                  <pre id="bibtext-plft">@unpublished{jeong2026plft,
-        title = {Probability-Lift Fine-Tuning for Knowledge Editing: Target-Token Prior as a Signal of Update Demand},
-        author = {Jeong, Hojun and Kim, Gyunyeop and Kang, Sangwoo},
-        note = {Manuscript under review at Expert Systems with Applications},
-        year = {2026}
-      }</pre>
-                  <button class="button" data-copy-target="bibtext-plft" type="button">Copy BibTeX</button>
-                  <span class="copy-status" aria-live="polite"></span>
-                </div>
-              </div>
-            </article>
+        <article class="publication" id="beyond-norm-publication">
+          <div>
+            <span class="pub-venue">Mathematics · 2026</span>
+            <h3 class="pub-title">Target Realization and Base-Relative Drift in Sequential Knowledge Editing: An Empirical Diagnostic Study</h3>
+            <p class="pub-authors"><span class="me">Hojun Jeong</span> and Sangwoo Kang</p>
+            <p class="pub-meta">Mathematics, 2026, 14(24), Article 4634 · December 2026</p>
+            <div class="pub-links">
+              <button aria-expanded="false" data-label="Summary" data-toggle-target="summary-beyond" type="button">Summary</button>
+              <button aria-expanded="false" data-label="BibTeX" data-toggle-target="bib-beyond" type="button">BibTeX</button>
+              <a href="https://www.mdpi.com/2227-7390/14/24/4634" target="_blank" rel="noopener noreferrer">Paper</a>
+              <a href="https://doi.org/10.3390/math14244634" target="_blank" rel="noopener noreferrer">DOI</a>
+            </div>
+            <div class="pub-details" id="summary-beyond">
+              <p>Examines discrepancies between intended edit targets and realized hidden states, geometry relative to the unedited Base model, and behavioral preservation over 40 editing trajectories. Angular information improved prediction of current locality in the primary analysis; intervention results do not isolate causal effects of individual displacement components.</p>
+            </div>
+            <div class="pub-details" id="bib-beyond">
+              <pre id="bibtext-beyond">@article{jeong2026target,
+          title = {Target Realization and Base-Relative Drift in Sequential Knowledge Editing: An Empirical Diagnostic Study},
+          author = {Jeong, Hojun and Kang, Sangwoo},
+          journal = {Mathematics},
+          volume = {14},
+          number = {24},
+          pages = {4634},
+          year = {2026},
+          doi = {10.3390/math14244634},
+          url = {https://www.mdpi.com/2227-7390/14/24/4634}
+        }</pre>
+              <button class="button" data-copy-target="bibtext-beyond" type="button">Copy BibTeX</button>
+              <span class="copy-status" aria-live="polite"></span>
+            </div>
+          </div>
+        </article>
 
-      <article class="publication" id="beyond-norm-publication">
-              <div>
-                <span class="pub-venue">Journal manuscript · Under review</span>
-                <h3 class="pub-title">Beyond Norm Growth: A Geometric Decomposition of Hidden-State Drift in Sequential Knowledge Editing</h3>
-                <p class="pub-authors"><span class="me">Hojun Jeong</span> and Sangwoo Kang</p>
-                <p class="pub-meta">Under review at an MDPI journal</p>
-                <div class="pub-links">
-                  <button aria-expanded="false" data-label="Summary" data-toggle-target="summary-beyond" type="button">Summary</button>
-                  <button aria-expanded="false" data-label="BibTeX" data-toggle-target="bib-beyond" type="button">BibTeX</button>
-                </div>
-                <div class="pub-details" id="summary-beyond">
-                  <p>Decomposes base-relative hidden-state displacement into parallel and orthogonal components to distinguish representation drift from norm growth. Orthogonal components account for approximately 98.7–99.3% of checkpoint-median displacement energy at the measured boundary. Controlled interventions show small, heterogeneous changes in locality and teacher-forced efficacy.</p>
-                </div>
-                <div class="pub-details" id="bib-beyond">
-                  <pre id="bibtext-beyond">@unpublished{jeong2026beyondnorm,
-        title = {Beyond Norm Growth: A Geometric Decomposition of Hidden-State Drift in Sequential Knowledge Editing},
-        author = {Jeong, Hojun and Kang, Sangwoo},
-        note = {Manuscript under review at an MDPI journal},
-        year = {2026}
-      }</pre>
-                  <button class="button" data-copy-target="bibtext-beyond" type="button">Copy BibTeX</button>
-                  <span class="copy-status" aria-live="polite"></span>
-                </div>
-              </div>
-            </article>
+        <article class="publication" id="hclt-publication">
+          <div>
+            <span class="pub-venue">HCLT · 2025</span>
+            <h3 class="pub-title">A Verify-Refine Hybrid for Dialogue Summarization with Topic Segmentation and Keypoint Coverage</h3>
+            <p class="pub-meta" lang="ko">검증-보강 하이브리드 대화 요약: 주제 분할과 키포인트 커버리지 제어</p>
+            <p class="pub-authors"><span class="me">Hojun Jeong</span> and Sangwoo Kang</p>
+            <p class="pub-meta">37th Annual Conference on Human and Language Technology, pp. 359–364, October 2025 · In Korean</p>
+            <p class="pub-award">Outstanding Presentation Paper Award · HCLT 2025</p>
+            <div class="pub-links">
+              <button aria-expanded="false" data-label="Summary" data-toggle-target="summary-verify" type="button">Summary</button>
+              <button aria-expanded="false" data-label="BibTeX" data-toggle-target="bib-verify" type="button">BibTeX</button>
+              <a href="https://koreascience.kr/article/CFKO202533743214929.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+            </div>
+            <div class="pub-details" id="summary-verify">
+              <p>Presents a verify-refine dialogue summarization framework combining topic segmentation with explicit checks for keypoint coverage.</p>
+            </div>
+            <div class="pub-details" id="bib-verify">
+              <pre id="bibtext-verify">@inproceedings{jeong2025verifyrefine,
+          title = {A Verify-Refine Hybrid for Dialogue Summarization with Topic Segmentation and Keypoint Coverage},
+          author = {Jeong, Hojun and Kang, Sangwoo},
+          booktitle = {Proceedings of the 37th Annual Conference on Human and Language Technology},
+          pages = {359--364},
+          year = {2025},
+          note = {In Korean},
+          url = {https://koreascience.kr/article/CFKO202533743214929.pdf}
+        }</pre>
+              <button class="button" data-copy-target="bibtext-verify" type="button">Copy BibTeX</button>
+              <span class="copy-status" aria-live="polite"></span>
+            </div>
+          </div>
+        </article>
 
-      <article class="publication">
-              <div>
-                <span class="pub-venue">HCLT · 2025</span>
-                <h3 class="pub-title">A Verify-Refine Hybrid for Dialogue Summarization with Topic Segmentation and Keypoint Coverage</h3>
-                <p class="pub-authors"><span class="me">Hojun Jeong</span> and Sangwoo Kang</p>
-                <p class="pub-meta">37th Annual Conference on Human and Language Technology, pp. 359–364, October 2025</p>
-                <p class="pub-award">Outstanding Presentation Paper Award · HCLT 2025</p>
-                <div class="pub-links">
-                  <button aria-expanded="false" data-label="Summary" data-toggle-target="summary-verify" type="button">Summary</button>
-                  <button aria-expanded="false" data-label="BibTeX" data-toggle-target="bib-verify" type="button">BibTeX</button>
-                </div>
-                <div class="pub-details" id="summary-verify">
-                  <p>Presents a verify-refine dialogue summarization framework combining topic segmentation with explicit checks for keypoint coverage.</p>
-                </div>
-                <div class="pub-details" id="bib-verify">
-                  <pre id="bibtext-verify">@inproceedings{jeong2025verifyrefine,
-        title = {A Verify-Refine Hybrid for Dialogue Summarization with Topic Segmentation and Keypoint Coverage},
-        author = {Jeong, Hojun and Kang, Sangwoo},
-        booktitle = {Proceedings of the 37th Annual Conference on Human and Language Technology},
-        pages = {359--364},
-        year = {2025}
-      }</pre>
-                  <button class="button" data-copy-target="bibtext-verify" type="button">Copy BibTeX</button>
-                  <span class="copy-status" aria-live="polite"></span>
-                </div>
-              </div>
-            </article>
+        <article class="publication" id="plft-publication">
+          <div>
+            <!-- Retain the earlier anchor for incoming links. -->
+            <span id="prior-publication" aria-hidden="true"></span>
+            <span class="pub-venue">ESWA · Under review</span>
+            <h3 class="pub-title">Probability-Lift Fine-Tuning for Knowledge Editing: Target-Token Prior as a Signal of Update Demand</h3>
+            <p class="pub-authors"><span class="me">Hojun Jeong*</span>, Gyunyeop Kim*, and Sangwoo Kang</p>
+            <p class="pub-meta">Under review at <em>Expert Systems with Applications</em> · *Equal contribution</p>
+            <div class="pub-links">
+              <button aria-expanded="false" data-label="Summary" data-toggle-target="summary-plft" type="button">Summary</button>
+              <button aria-expanded="false" data-label="BibTeX" data-toggle-target="bib-plft" type="button">BibTeX</button>
+            </div>
+            <div class="pub-details" id="summary-plft">
+              <p>Studies target-token prior probability as a signal of update demand and proposes a two-stage probability-lift initialization before fine-tuning. On LLaMA-3.2-3B / CounterFact, the FT-M score improves from 58.43 to 72.41 and specificity from 33.55 to 59.40. Improvements under long sequential editing are weaker and heterogeneous.</p>
+            </div>
+            <div class="pub-details" id="bib-plft">
+              <pre id="bibtext-plft">@unpublished{jeong2026plft,
+          title = {Probability-Lift Fine-Tuning for Knowledge Editing: Target-Token Prior as a Signal of Update Demand},
+          author = {Jeong, Hojun and Kim, Gyunyeop and Kang, Sangwoo},
+          note = {Manuscript under review at Expert Systems with Applications},
+          year = {2026}
+        }</pre>
+              <button class="button" data-copy-target="bibtext-plft" type="button">Copy BibTeX</button>
+              <span class="copy-status" aria-live="polite"></span>
+            </div>
+          </div>
+        </article>
       </div>
+    </section>
+
+    <section class="section" aria-labelledby="awards-heading">
+      <div class="section-head">
+        <h2 id="awards-heading">Honors &amp; Awards</h2>
+        <a href="cv.html#awards">View all →</a>
+      </div>
+      <div class="timeline-list">
+        <article class="timeline-item">
+          <p class="timeline-date">Oct 2025</p>
+          <div>
+            <h3>Outstanding Presentation Paper Award</h3>
+            <p class="timeline-place">HCLT 2025</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <p class="timeline-date">Oct 2024</p>
+          <div>
+            <h3>Gold Prize (Director’s Award)</h3>
+            <p class="timeline-place">National Institute of Korean Language (NIKL)</p>
+            <p>2024 Korean Language Proficiency Evaluation Competition for AI</p>
+          </div>
+        </article>
+      </div>
+      <p><a class="text-link" href="cv.html#competitions">Competition results →</a></p>
     </section>
 
     <section class="section" aria-labelledby="background-heading">
@@ -250,13 +329,13 @@
         <article class="timeline-item">
           <p class="timeline-date">Sep 2023–Feb 2025</p>
           <div>
-            <h3>Research Assistant</h3>
-            <p class="timeline-place">NLP / AI Lab, Gachon University · Advisor: Prof. Sangwoo Kang</p>
+            <h3>Undergraduate Research Assistant</h3>
+            <p class="timeline-place">ISNLP Lab, Gachon University · Advisor: Prof. Sangwoo Kang</p>
             <p>Developed fine-tuning, prompting, and evaluation pipelines for dialogue summarization and knowledge editing.</p>
           </div>
         </article>
         <article class="timeline-item">
-          <p class="timeline-date">Mar 2025–Present</p>
+          <p class="timeline-date">Mar 2025–Feb 2027 (Expected)</p>
           <div>
             <h3>M.S. in AI Software (Artificial Intelligence)</h3>
             <p class="timeline-place">Gachon University · GPA: 4.3 / 4.5</p>
@@ -283,7 +362,7 @@
   <footer class="site-footer">
     <div class="footer-wrap">
       <span>© 2026 Hojun Jeong</span>
-      <span>Last updated October 2026</span>
+      <span>Last updated December 2026</span>
     </div>
   </footer>
   <script src="assets/script.js"></script>
